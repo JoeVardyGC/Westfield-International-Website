@@ -2,6 +2,11 @@ import { StatItem, ChoiceCard, AcademicLevel, NewsArticle, GalleryItem, Testimon
 
 export const HERO_SLIDES = [
   {
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091979/ChatGPT_Image_Jun_10_2026_11_35_46_AM_swsdh0.png',
+    title: 'Rich Holism in Extracurriculars',
+    subtitle: 'From dynamic sports tournaments to glorious choir performances and national excursions, learning has no boundaries here.'
+  },
+  {
     image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091975/ChatGPT_Image_Jun_10_2026_11_44_58_AM_ot0yfb.png',
     title: 'Nurturing Academic Greatness',
     subtitle: 'Providing state-of-the-art classrooms and global standard curriculum, inspiring excellence from foundation to Junior High.'
@@ -20,11 +25,6 @@ export const HERO_SLIDES = [
     image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091978/ChatGPT_Image_Jun_10_2026_11_39_55_AM_kqle0p.png',
     title: 'Rigorous Secondary Foundations',
     subtitle: 'Equipping our scholars with critical thinking and structured curriculum for international exam standards.'
-  },
-  {
-    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091979/ChatGPT_Image_Jun_10_2026_11_35_46_AM_swsdh0.png',
-    title: 'Rich Holism in Extracurriculars',
-    subtitle: 'From dynamic sports tournaments to glorious choir performances and national excursions, learning has no boundaries here.'
   }
 ];
 
@@ -188,58 +188,34 @@ export const NEWS_EVENTS_DATA: NewsArticle[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: 'g-class-1',
-    title: 'Interactive Phonics Class',
+    id: 'g-carousel-1',
+    title: 'Nurturing Academic Greatness',
     category: 'classroom',
-    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800'
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091975/ChatGPT_Image_Jun_10_2026_11_44_58_AM_ot0yfb.png'
   },
   {
-    id: 'g-grad-1',
-    title: 'Caps in the Air: Future Leaders',
-    category: 'graduation',
-    image: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 'g-excur-1',
-    title: 'Kakum Canopy Suspension Walk',
-    category: 'excursions',
-    image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 'g-indep-1',
-    title: 'Student Cadet Corps',
-    category: 'independence',
-    image: 'https://images.unsplash.com/photo-1562774053-4ab90860b943?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 'g-sports-1',
-    title: 'Track and Field Relay Finals',
-    category: 'sports',
-    image: 'https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&q=80&w=800'
-  },
-  {
-    id: 'g-art-1',
-    title: 'Creative Watercolor Exhibition',
+    id: 'g-carousel-2',
+    title: 'Empowering the Next Tech Pioneers',
     category: 'art',
-    image: 'https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&q=80&w=800'
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091976/ChatGPT_Image_Jun_10_2026_11_41_26_AM_ofcggd.png'
   },
   {
-    id: 'g-choir-1',
-    title: 'Golden Voices Student Choir',
-    category: 'choir',
-    image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=800'
+    id: 'g-carousel-3',
+    title: 'Character, Discipline & Integrity',
+    category: 'graduation',
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091978/ChatGPT_Image_Jun_10_2026_11_32_47_AM_k0ixhn.png'
   },
   {
-    id: 'g-class-2',
-    title: 'Advanced Computer Lab Coding',
-    category: 'classroom',
-    image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=800'
+    id: 'g-carousel-4',
+    title: 'Rigorous Secondary Foundations',
+    category: 'excursions',
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091978/ChatGPT_Image_Jun_10_2026_11_39_55_AM_kqle0p.png'
   },
   {
-    id: 'g-sports-2',
-    title: 'Cooperative Soccer Cup Winners',
+    id: 'g-carousel-5',
+    title: 'Rich Holism in Extracurriculars',
     category: 'sports',
-    image: 'https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&q=80&w=800'
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091979/ChatGPT_Image_Jun_10_2026_11_35_46_AM_swsdh0.png'
   }
 ];
 
