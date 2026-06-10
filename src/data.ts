@@ -2,22 +2,27 @@ import { StatItem, ChoiceCard, AcademicLevel, NewsArticle, GalleryItem, Testimon
 
 export const HERO_SLIDES = [
   {
-    image: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=1920',
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091975/ChatGPT_Image_Jun_10_2026_11_44_58_AM_ot0yfb.png',
     title: 'Nurturing Academic Greatness',
     subtitle: 'Providing state-of-the-art classrooms and global standard curriculum, inspiring excellence from foundation to Junior High.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=1920',
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091976/ChatGPT_Image_Jun_10_2026_11_41_26_AM_ofcggd.png',
     title: 'Empowering the Next Tech Pioneers',
     subtitle: 'Comprehensive computer science education and STEAM projects prepare Westfield students to lead tomorrow.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&q=80&w=1920',
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091978/ChatGPT_Image_Jun_10_2026_11_32_47_AM_k0ixhn.png',
     title: 'Character, Discipline & Integrity',
     subtitle: 'We craft robust leaders with strong values, dynamic emotional intelligence, and patriotic civic responsibilities.'
   },
   {
-    image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=1920',
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091978/ChatGPT_Image_Jun_10_2026_11_39_55_AM_kqle0p.png',
+    title: 'Rigorous Secondary Foundations',
+    subtitle: 'Equipping our scholars with critical thinking and structured curriculum for international exam standards.'
+  },
+  {
+    image: 'https://res.cloudinary.com/dslngzls6/image/upload/v1781091979/ChatGPT_Image_Jun_10_2026_11_35_46_AM_swsdh0.png',
     title: 'Rich Holism in Extracurriculars',
     subtitle: 'From dynamic sports tournaments to glorious choir performances and national excursions, learning has no boundaries here.'
   }

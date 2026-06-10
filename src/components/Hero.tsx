@@ -27,7 +27,7 @@ export default function Hero({ onNavigate }: HeroProps) {
 
   return (
     <div className="relative">
-      <section id="home" className="relative text-white min-h-[92vh] flex flex-col justify-center overflow-hidden">
+      <section id="home" className="relative text-white min-h-[96vh] flex flex-col justify-center overflow-hidden">
         
         {/* Background Cinematic Slide Carousel */}
         <div className="absolute inset-0 z-0">
@@ -40,11 +40,11 @@ export default function Hero({ onNavigate }: HeroProps) {
               transition={{ duration: 1.4, ease: 'easeOut' }}
               className="absolute inset-0 bg-cover bg-center"
               style={{
-                backgroundImage: `linear-gradient(to bottom, rgba(0, 45, 114, 0.35) 0%, rgba(0,0,0,0.42) 60%, rgba(0,0,0,0.65) 100%), url("${HERO_SLIDES[currentSlide].image}")`,
+                backgroundImage: `linear-gradient(to right, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.5) 40%, rgba(0, 0, 0, 0.15) 75%, rgba(0, 0, 0, 0.05) 100%), url("${HERO_SLIDES[currentSlide].image}")`,
               }}
             />
           </AnimatePresence>
-          <div className="absolute inset-0 bg-black/30 pointer-events-none" />
+          <div className="absolute inset-0 bg-black/5 pointer-events-none" />
         </div>
 
         {/* Slide Navigation Manual Arrows (Minimal Kingster Style) */}
