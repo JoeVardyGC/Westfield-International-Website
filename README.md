@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Westfield International School website
 
-# Run and deploy your AI Studio app
+A website for a school in Klagon, near Tema, with everything a parent looks for on one page.
 
-This contains everything you need to run your app locally.
+Made by **Musah Abubakar Sadik (Joe Vardy)**, [Techloom Ghana](https://techloomghana.netlify.app).
 
-View your app in AI Studio: https://ai.studio/apps/9bdb1f36-3b63-41a9-b9b6-345cb1da7ed1
+## What it does
 
-## Run Locally
+- Opening slides, a short introduction and the school's figures
+- Academic levels and the reasons to choose the school
+- News, a photo gallery and testimonials
+- An admissions form in steps, and a contact section
 
-**Prerequisites:**  Node.js
+This is a front-end build. The admissions and contact forms show a thank-you message but don't send anything yet, so they need an email service or a database before real use.
 
+## Built with
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+React, TypeScript, Vite, Tailwind CSS and Motion. Type is set in Inter and Playfair Display.
+
+## Run it
+
+Needs Node.js.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # the finished site, in dist/
+npm run lint       # checks the TypeScript
+```
+
+No keys are needed. `GEMINI_API_KEY` in `.env.example` is left over from Google AI Studio, where the project was started, and the site doesn't use it. Only `scripts/analyze_logo.ts`, a one-time tool, does.
